@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stretch Fabric Made Easy – Sew Knits Perfectly on Your Regular Machine</title>
+<meta name="description" content="Stop skipped stitches, wavy seams and puckering. The step-by-step guide to sewing stretch fabric on a regular sewing machine – no serger needed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Montserrat:wght@400;500;600;700;800&family=Noto+Sans:wght@400;600;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<style>
+  /* =========================================================
+     CONFIG RÁPIDA
+     - Troque CHECKOUT_URL em todos os botões (busque por "#checkout")
+     - Troque os blocos .ph (placeholders) por <img src="...">
+     ========================================================= */
+  :root{
+    --green-900:#0f4a3b;
+    --green-800:#145c49;
+    --green-700:#0f6b55;
+    --green-600:#1d7a61;
+    --cream:#fbf8ef;
+    --yellow:#fde68a;
+    --yellow-soft:#fff7c7;
+    --yellow-title:#fde047;
+    --lime:#8cc63f;
+    --red:#d81e1e;
+    --btn:#1fa33a;
+    --btn-dark:#178a2f;
+    --text:#1f2a24;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--text);font-family:'Noto Sans',sans-serif;line-height:1.45;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  .wrap{max-width:740px;margin:0 auto;padding:0 14px}
+  .serif{font-family:'Bree Serif',serif;font-weight:400}
+  .mont{font-family:'Montserrat',sans-serif}
+  .script{font-family:'Dancing Script',cursive}
+
+  /* placeholder de imagem — substitua por <img> */
+  .ph{background:repeating-linear-gradient(45deg,#e9e3cf,#e9e3cf 10px,#f2edda 10px,#f2edda 20px);border:2px dashed #b9ad85;color:#6b6142;display:flex;align-items:center;justify-content:center;text-align:center;font:600 13px/1.3 'Montserrat',sans-serif;padding:12px}
+  .ph.dark{background:repeating-linear-gradient(45deg,#2a6e5b,#2a6e5b 10px,#246350 10px,#246350 20px);border-color:#5fa38b;color:#d6efe5}
+
+  /* ===== HERO ===== */
+  .hero{background:linear-gradient(160deg,#1d6b52 0%,var(--green-900) 100%);margin-top:20px;padding:34px 22px 0;color:#fff;text-align:center;overflow:hidden;border-radius:2px}
+  .hero h1{font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(34px,8vw,56px);line-height:1.02;letter-spacing:-.5px}
+  .hero h1 .y{color:var(--yellow-title)}
+  .hero h2{font-family:'Bree Serif',serif;font-weight:400;font-size:clamp(20px,4.4vw,30px);line-height:1.18;margin:16px 0 12px}
+  .hero p.small{font-family:Georgia,serif;font-size:15px;opacity:.95}
+  .hero-grid{display:grid;grid-template-columns:1.15fr 1fr;align-items:end;gap:10px;margin-top:20px;text-align:left}
+  .hero-list{background:rgba(255,255,255,.14);border-radius:14px;padding:16px 14px;margin-bottom:28px;list-style:none}
+  .hero-list li{display:flex;gap:9px;align-items:flex-start;font:500 15px/1.3 'Montserrat',sans-serif;padding:6px 0}
+  .hero-list li::before{content:"✓";flex:0 0 20px;height:20px;border-radius:50%;background:var(--lime);color:#14402f;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .hero-photo{position:relative;min-height:330px}
+  .hero-photo .ph{height:100%;min-height:330px}
+  .hero-photo .sig{position:absolute;top:14px;right:10px;color:#fff;font-size:22px;transform:rotate(-8deg);text-shadow:0 1px 4px rgba(0,0,0,.4)}
+
+  /* ===== FOR YOU IF ===== */
+  .foryou{margin-top:30px}
+  .foryou .head{background:var(--yellow-soft);padding:22px 16px;text-align:center}
+  .foryou .head h2{font-family:'Montserrat',sans-serif;font-weight:800;color:var(--green-800);font-size:clamp(28px,6.4vw,44px);letter-spacing:-.5px}
+  .foryou .body{background:var(--green-700);padding:26px 22px 40px}
+  .check-row{display:flex;gap:18px;align-items:center;color:#fff;font-size:clamp(18px,4vw,26px);line-height:1.25;padding:16px 0}
+  .check-row b{font-weight:700}
+  .chalk{flex:0 0 52px;height:52px;border:3px solid #fff;border-radius:4px;position:relative;transform:rotate(-2deg)}
+  .chalk::after{content:"✓";position:absolute;left:8px;top:-14px;font-size:50px;font-weight:300;color:#fff}
+
+  /* ===== DISCOVER ===== */
+  .discover{background:var(--green-600);margin-top:22px;padding:36px 22px 40px;text-align:center}
+  .discover h2{font-family:'Bree Serif',serif;font-weight:400;color:#fff;font-size:clamp(24px,5.4vw,36px);line-height:1.15}
+  .discover h2 .y{color:var(--yellow-title)}
+  .discover h3{font-family:'Bree Serif',serif;font-weight:400;color:#fff;font-size:clamp(22px,4.8vw,32px);line-height:1.15;margin:24px 0 26px}
+  .pill{display:flex;align-items:center;margin:0 0 18px;text-align:center}
+  .pill .ic{flex:0 0 66px;height:66px;border-radius:50%;background:var(--lime);color:#fff;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center;position:relative;z-index:2;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+  .pill .tx{flex:1;background:var(--yellow-soft);border-radius:0 30px 30px 0;margin-left:-22px;padding:14px 18px 14px 34px;font-size:clamp(16px,3.6vw,22px);line-height:1.25;color:#1d1d1d;box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  /* ===== WHAT YOU'LL FIND ===== */
+  .find{max-width:600px;margin:22px auto 0;background:var(--green-700)}
+  .find .head{background:var(--yellow-soft);padding:18px 16px 14px;text-align:center}
+  .find .head h2{font-family:'Bree Serif',serif;font-weight:400;color:var(--green-800);font-size:clamp(28px,6vw,40px);line-height:1.05}
+  .module{display:grid;grid-template-columns:44% 1fr;gap:16px;align-items:center;padding:22px 16px 22px 0;color:#fff}
+  .module.rev{grid-template-columns:1fr 44%;padding:22px 0 22px 16px}
+  .module.rev .blob{order:2}
+  .blob{aspect-ratio:1/1;border-radius:0 58% 52% 0/0 55% 48% 0;overflow:hidden;box-shadow:10px 0 0 var(--yellow-soft)}
+  .module.rev .blob{border-radius:58% 0 0 52%/55% 0 0 48%;box-shadow:-10px 0 0 var(--yellow-soft)}
+  .blob .ph{height:100%}
+  .module h3{font-family:'Bree Serif',serif;font-weight:400;font-size:clamp(20px,4.4vw,27px);line-height:1.1;padding-bottom:8px;border-bottom:2px solid var(--yellow);margin-bottom:10px;display:inline-block}
+  .module p{font-family:Georgia,serif;font-size:14.5px;line-height:1.4;opacity:.95}
+  .find .tag{text-align:right;padding:0 26px 22px;color:var(--yellow-soft);font-size:24px}
+
+  .big-module{background:var(--green-700);margin-top:0;color:#fff;padding:28px 0 6px;overflow:hidden}
+  .big-module .row{display:grid;grid-template-columns:1fr 38%;gap:14px;align-items:center;padding:0 0 26px 22px}
+  .big-module .row.rev{grid-template-columns:38% 1fr;padding:0 22px 26px 0}
+  .big-module .row.rev .blob{order:-1}
+  .big-module h3{font-family:'Bree Serif',serif;font-weight:400;font-size:clamp(28px,6.4vw,46px);line-height:1;padding-bottom:10px;border-bottom:3px solid var(--yellow);display:inline-block;margin-bottom:14px}
+  .big-module p{font:600 clamp(15px,3.4vw,19px)/1.4 'Noto Sans',sans-serif}
+
+  /* ===== INSTRUCTOR ===== */
+  .creator{max-width:520px;margin:40px auto 0;padding:0 8px}
+  .eyebrow{display:flex;gap:8px;align-items:center;font:600 13px 'Montserrat',sans-serif;color:var(--green-800);letter-spacing:.3px;text-transform:uppercase}
+  .eyebrow .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,#f58529,#dd2a7b)}
+  .creator h2{font-family:'Bree Serif',serif;font-weight:400;color:var(--green-800);font-size:clamp(30px,6.4vw,42px);line-height:1.08;margin:14px 0 12px}
+  .creator .handle{font:700 20px 'Montserrat',sans-serif;color:var(--green-900)}
+  .creator .handle .v{display:inline-block;width:18px;height:18px;border-radius:50%;background:#3897f0;color:#fff;font-size:11px;text-align:center;line-height:18px;vertical-align:middle}
+  .creator p{font-size:17px;margin:10px 0 16px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #cfc8b0;border-bottom:1px solid #cfc8b0;padding:16px 0;margin-bottom:16px}
+  .stats div+div{border-left:1px solid #cfc8b0;padding-left:20px}
+  .stats strong{display:block;font-family:'Bree Serif',serif;font-weight:400;font-size:40px;color:var(--green-900);line-height:1}
+  .stats span{font-size:14px;color:#555}
+  .creator .ph{height:300px;border-radius:14px;margin-top:16px}
+
+  /* ===== OFFER CARD ===== */
+  .offer{max-width:620px;margin:26px auto 0;background:#fff;border-radius:10px;padding:28px 20px 34px;text-align:center}
+  .offer h2{font:700 clamp(24px,5.2vw,32px)/1.12 'Montserrat',sans-serif;color:var(--green-700)}
+  .offer h2 u{text-decoration-thickness:3px;text-underline-offset:4px}
+  .offer .lead{font:400 17px/1.25 'Montserrat',sans-serif;margin:16px 0 18px;color:#222}
+  .offer .lead b{font-weight:800}
+  .offer .mock{height:360px;border-radius:6px}
+  .offer .limited{font:800 clamp(20px,4.8vw,28px) 'Montserrat',sans-serif;color:var(--red);margin-top:22px}
+  .offer .normal{font:500 16px 'Montserrat',sans-serif;margin-top:10px}
+  .offer .normal s{color:#333}
+  .offer .launch{font:600 clamp(17px,4vw,22px) 'Montserrat',sans-serif;color:var(--red);margin-top:8px}
+  .price{display:flex;justify-content:center;align-items:flex-end;color:var(--btn-dark);font-family:'Montserrat',sans-serif;font-weight:800;margin:18px 0 26px;line-height:.8}
+  .price .cur{font-size:22px;margin-right:4px}
+  .price .int{font-size:120px;letter-spacing:-6px}
+  .price .cents{font-size:20px;margin-left:6px}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--btn);color:#fff;text-decoration:none;font:800 clamp(16px,3.8vw,20px) 'Montserrat',sans-serif;padding:16px 26px;border-radius:4px;box-shadow:0 5px 0 var(--btn-dark),0 8px 16px rgba(0,0,0,.18);text-transform:uppercase;transition:transform .1s;animation:pulse 2.2s infinite}
+  .btn:hover{transform:translateY(-2px)}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+  .secure{font:500 13px 'Montserrat',sans-serif;color:#666;margin-top:16px}
+  .guarantee{display:flex;gap:14px;align-items:center;text-align:left;background:var(--cream);border-radius:10px;padding:14px;margin-top:20px}
+  .guarantee .seal{flex:0 0 74px;height:74px;border-radius:50%;background:var(--green-700);color:var(--yellow-title);display:flex;flex-direction:column;align-items:center;justify-content:center;font:800 22px/1 'Montserrat',sans-serif;border:3px dashed var(--yellow)}
+  .guarantee .seal small{font-size:9px;letter-spacing:.5px}
+  .guarantee p{font:400 14px/1.35 'Montserrat',sans-serif}
+
+  .live{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:24px;font:500 15px 'Montserrat',sans-serif;color:#222}
+  .live-dot{width:13px;height:13px;border-radius:50%;background:#e0263a;animation:blink 1.4s infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+
+  /* ===== REVIEWS ===== */
+  .reviews{max-width:740px;margin:36px auto 0;text-align:center;padding:0 10px}
+  .stars{color:#f4b400;font-size:26px;letter-spacing:3px}
+  .reviews .top{font:700 22px 'Montserrat',sans-serif;margin:6px 0 30px}
+  .review{padding:22px 0 34px}
+  .review .stars{font-size:18px}
+  .review h4{font:700 15px 'Montserrat',sans-serif;margin:4px 0 12px}
+  .review p{font:400 15px/1.45 'Montserrat',sans-serif;color:#333}
+  .review .ph{width:200px;height:200px;border-radius:14px;margin:16px auto 10px}
+  .review .who{display:inline-flex;gap:12px;align-items:center;font:500 18px 'Montserrat',sans-serif;margin-top:8px}
+  .review .av{width:50px;height:50px;border-radius:50%;background:#fff;border:2px solid #222;display:flex;align-items:center;justify-content:center;font-size:24px}
+
+  /* ===== BONUSES ===== */
+  .bonus-title{text-align:center;font:500 clamp(22px,5vw,30px)/1.2 'Montserrat',sans-serif;color:var(--green-800);margin:40px 0 14px;padding:0 10px}
+  .bonus-title b{font-weight:800}
+  .bonuses{background:var(--green-900);padding:30px 14px 36px;color:#fff}
+  .bonus-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px 18px;max-width:640px;margin:0 auto}
+  .bonus{text-align:center}
+  .bonus .ph{aspect-ratio:3/4;border-radius:4px;margin-bottom:12px}
+  .bonus .lbl{display:inline-block;background:var(--yellow-title);color:var(--green-900);font:800 11px 'Montserrat',sans-serif;padding:3px 10px;border-radius:20px;margin-bottom:8px}
+  .bonus h4{font:700 16px/1.2 'Montserrat',sans-serif;color:var(--yellow-title);margin-bottom:6px}
+  .bonus p{font:400 13px/1.4 'Montserrat',sans-serif;opacity:.95}
+  .bonus .val{display:block;margin-top:6px;font:600 12px 'Montserrat',sans-serif;color:#bfe3d4}
+
+  /* ===== EMOTIONAL BANNER ===== */
+  .banner{max-width:740px;margin:30px auto 0;position:relative;padding:0 14px}
+  .banner .ph{height:340px;border-radius:50% 50% 0 0/40% 40% 0 0}
+  .banner .panel{background:#c9bd55;width:72%;margin:-40px auto 0;padding:46px 20px 30px;text-align:center;position:relative}
+  .banner .chip{position:absolute;right:-60px;top:-22px;background:#8a3f12;color:#fff;font:700 12px/1.2 'Montserrat',sans-serif;padding:10px 18px;border-radius:0 30px 30px 0;text-align:left;text-transform:uppercase}
+  .banner .panel h3{font:700 clamp(22px,5vw,34px)/1.18 'Montserrat',sans-serif;color:#fff;text-transform:uppercase}
+  .banner .panel .script{color:#8a3f12;font-size:clamp(30px,7vw,48px);line-height:1.15;margin-top:12px}
+
+  /* ===== RECAP ===== */
+  .recap{max-width:740px;margin:26px auto 0;background:linear-gradient(rgba(15,74,59,.55),rgba(15,74,59,.55)),repeating-linear-gradient(45deg,#3d7f6a,#3d7f6a 14px,#367561 14px,#367561 28px);padding:30px 34px 36px}
+  .recap h2{font:800 clamp(28px,6vw,42px)/1.08 'Montserrat',sans-serif;color:#fff;text-align:center;text-shadow:0 2px 6px rgba(0,0,0,.35);margin-bottom:22px}
+  .recap .item{background:var(--cream);border-radius:26px;padding:18px 24px;margin:0 0 18px;font-size:clamp(17px,3.8vw,23px);line-height:1.3;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+
+  /* ===== FAQ ===== */
+  .faq{max-width:740px;margin:36px auto 0;padding:0 0 10px}
+  .faq h2{text-align:center;font:700 clamp(24px,5.4vw,32px) 'Montserrat',sans-serif;color:var(--green-700);margin-bottom:18px}
+  details{border-top:1px solid #d8d2bf}
+  details:last-of-type{border-bottom:1px solid #d8d2bf}
+  summary{list-style:none;cursor:pointer;padding:14px 40px 14px 16px;font:600 16px/1.3 'Montserrat',sans-serif;position:relative}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--green-700)}
+  details[open] summary{background:var(--yellow-soft)}
+  details[open] summary::after{content:"–"}
+  details .ans{padding:14px 16px 18px;font:500 15.5px/1.5 'Montserrat',sans-serif;color:#2a2a2a}
+
+  footer{max-width:740px;margin:20px auto 0;padding:10px 16px 40px;font:400 12px/1.5 'Montserrat',sans-serif;color:#555;text-align:center}
+  footer a{color:#555}
+
+  /* ===== IMAGENS ===== */
+  .hero-grid{align-items:stretch}
+  .hero-list{align-self:end}
+  .hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+  .blob img{width:100%;height:100%;object-fit:cover}
+  .creator-img{width:100%;border-radius:14px;margin-top:16px}
+  .mockimg{width:100%;height:auto}
+  .bonus-img{width:100%;aspect-ratio:1/1;object-fit:contain;margin-bottom:8px;filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+  .banner-img{width:100%;height:420px;object-fit:cover;object-position:center 20%;border-radius:50% 50% 0 0/40% 40% 0 0}
+
+  .review-img{width:220px;height:275px;object-fit:cover;border-radius:14px;margin:16px auto 10px;display:block}
+
+  /* ===== MOBILE ===== */
+  @media (max-width:560px){
+    .hero{padding:28px 14px 0}
+    .hero-grid{grid-template-columns:1fr 1fr;gap:8px}
+    .hero-list{padding:12px 10px}
+    .hero-list li{font-size:12.5px;padding:4px 0}
+    .hero-list li::before{flex-basis:17px;height:17px;font-size:10px}
+    .hero-photo,.hero-photo .ph,.hero-photo img{min-height:260px}
+    .check-row{gap:14px}
+    .chalk{flex-basis:40px;height:40px}
+    .chalk::after{font-size:38px;left:6px;top:-11px}
+    .pill .ic{flex-basis:54px;height:54px;font-size:32px}
+    .module,.module.rev{grid-template-columns:40% 1fr}
+    .module.rev{grid-template-columns:1fr 40%}
+    .module p{font-size:13px}
+    .big-module .row,.big-module .row.rev{grid-template-columns:1fr;padding:0 22px 30px}
+    .big-module .row .blob{width:70%;margin:0 -22px 0 auto;border-radius:58% 0 0 52%/55% 0 0 48%;box-shadow:-10px 0 0 var(--yellow-soft)}
+    .big-module .row.rev .blob{order:0;margin:0 auto 0 -22px;border-radius:0 58% 52% 0/0 55% 48% 0 !important;box-shadow:10px 0 0 var(--yellow-soft) !important}
+    .bonus-grid{grid-template-columns:1fr 1fr}
+    .banner .panel{width:88%}
+    .banner .chip{right:-10px}
+    .recap{padding:24px 16px 28px}
+    .price .int{font-size:100px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<div class="wrap">
+  <section class="hero">
+    <h1><span class="y">Stretch Fabric</span><br>Made Easy</h1>
+    <h2>Tired of skipped stitches, wavy seams and puckered knits that end up in the scrap pile?</h2>
+    <p class="small">The step-by-step guide to sewing stretch fabric on your <b>regular</b> machine — no serger needed. Perfect for:</p>
+    <div class="hero-grid">
+      <ul class="hero-list">
+        <li>T-shirts &amp; tops</li>
+        <li>Leggings &amp; yoga pants</li>
+        <li>Lounge pants &amp; joggers</li>
+        <li>Hoodies &amp; sweatshirts</li>
+        <li>Pajamas &amp; kids' clothes</li>
+        <li>Swimwear &amp; activewear</li>
+        <li>Knit dresses &amp; skirts</li>
+        <li>Plus-size friendly fits</li>
+      </ul>
+      <div class="hero-photo">
+        <!-- TROQUE: foto da instrutora (recorte com fundo verde, sorrindo, na máquina de costura) -->
+        <img src="img/instrutora-hero.webp" alt="Helen Brooks at her sewing machine">
+        <span class="sig script">Helen Brooks</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOR YOU IF ================= -->
+  <section class="foryou">
+    <div class="head"><h2>This guide is for you if...</h2></div>
+    <div class="body">
+      <div class="check-row"><span class="chalk"></span><div>Your machine <b>skips stitches, chews the fabric or breaks the thread</b> every time you try a knit.</div></div>
+      <div class="check-row"><span class="chalk"></span><div>Your seams come out <b>wavy, stretched-out or puckered</b> — and pop the first time you wear it.</div></div>
+      <div class="check-row"><span class="chalk"></span><div>You <b>don't own a serger</b> (and don't want to spend $300+ on one) but still want clothes that look store-bought.</div></div>
+      <div class="check-row"><span class="chalk"></span><div>You've watched dozens of YouTube videos and still <b>don't know which needle, thread or stitch</b> to use.</div></div>
+      <div class="check-row"><span class="chalk"></span><div>You're tired of <b>wasting beautiful (and expensive) fabric</b> on projects that never work out.</div></div>
+    </div>
+  </section>
+
+  <!-- ================= DISCOVER ================= -->
+  <section class="discover">
+    <h2>Discover how a few <span class="y">simple machine settings</span> can turn stretchy, slippery knits into smooth, professional-looking seams...</h2>
+    <h3>without buying a serger or any expensive equipment...</h3>
+    <div class="pill"><span class="ic">✓</span><div class="tx">Sew knits with <b>the machine you already own.</b></div></div>
+    <div class="pill"><span class="ic">✓</span><div class="tx">Jersey, rib, spandex, French terry, scuba — <b>know exactly how to handle each one.</b></div></div>
+    <div class="pill"><span class="ic">✓</span><div class="tx">Say goodbye to <b>skipped stitches and wavy hems</b> for good.</div></div>
+    <div class="pill"><span class="ic">✓</span><div class="tx">Make <b>clothes that actually fit</b> your body — any size.</div></div>
+    <div class="pill"><span class="ic">✓</span><div class="tx">Sew with confidence, <b>without the frustration.</b></div></div>
+  </section>
+
+  <!-- ================= WHAT YOU'LL FIND ================= -->
+  <section class="find">
+    <div class="head"><h2>What's inside<br>the guide?</h2></div>
+
+    <div class="module">
+      <div class="blob"><img src="img/foto-agulha.webp" alt="Sewing machine needle stitching jersey knit"></div>
+      <div>
+        <h3>+ Machine Setup Guide</h3>
+        <p>The exact needle (ballpoint vs. stretch), thread, tension, stitch length and presser-foot pressure for every type of knit — with simple charts you can keep next to your machine.</p>
+      </div>
+    </div>
+
+    <div class="module rev">
+      <div class="blob"><img src="img/foto-antes-depois.webp" alt="Wavy hem vs. smooth hem"></div>
+      <div>
+        <h3>+ The 9 Fatal Mistakes</h3>
+        <p>The beginner mistakes that cause skipped stitches, tunneling, wavy seams and broken thread — and the 30-second fix for each one.</p>
+      </div>
+    </div>
+
+    <div class="module">
+      <div class="blob"><img src="img/foto-tecidos.webp" alt="Knit fabrics on shelves"></div>
+      <div>
+        <h3>+ Knit Fabric Encyclopedia</h3>
+        <p>Jersey, rib, interlock, spandex, French terry, scuba, double brushed poly and more: how much each one stretches, what to make with it and how to cut it without distortion.</p>
+      </div>
+    </div>
+    <div class="tag script">Sew it once. Wear it for years.</div>
+  </section>
+
+  <section class="big-module">
+    <div class="row">
+      <div>
+        <h3>+ 10 Beginner Projects</h3>
+        <p>Step-by-step projects with clear diagrams: the perfect basic tee, high-waisted leggings, lounge joggers, a cozy hoodie, a knit skirt, pajama shorts, kids' leggings and more — with simple formulas to draft each pattern from your own measurements, in any size from XS to 4XL.</p>
+      </div>
+      <div class="blob"><img src="img/foto-roupas-prontas.webp" alt="Handmade tee, leggings, joggers and hoodie"></div>
+    </div>
+    <div class="row rev">
+      <div class="blob" style="border-radius:0 58% 52% 0/0 55% 48% 0;box-shadow:10px 0 0 var(--yellow-soft)"><img src="img/foto-barra.webp" alt="Sewing a twin-needle hem on knit fabric"></div>
+      <div>
+        <h3>+ Pro Finishing</h3>
+        <p>Neckbands that lie flat, stretchy hems that never pop, elastic waistbands, twin-needle tricks (and what to do if you don't have one). The details that make it look store-bought.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INSTRUCTOR ================= -->
+  <section class="creator">
+    <div class="eyebrow"><span class="dot"></span>From our sewing room to yours</div>
+    <h2>Meet your<br>instructor.</h2>
+    <div class="handle">Helen Brooks <span class="v">✓</span></div>
+    <p>Helen has been sewing for over 35 years and has spent the last decade teaching beginners how to tame stretchy, slippery knits on ordinary home machines — no serger, no fancy tools.</p>
+    <div class="stats">
+      <div><strong>35+</strong><span>years at the sewing machine</span></div>
+      <div><strong>10</strong><span>step-by-step projects<br>in the guide</span></div>
+    </div>
+    <p>Now you can have every trick she uses for stretch fabric <b>in one simple guide.</b></p>
+    <img class="creator-img" src="img/instrutora-ensinando.webp" alt="Helen Brooks showing a t-shirt she sewed">
+  </section>
+
+  <!-- ================= OFFER #1 ================= -->
+  <div class="live"><span class="live-dot"></span><b class="viewers">47</b>&nbsp;people are viewing this offer right now</div>
+  <section class="offer" id="offer" style="margin-top:12px">
+    <h2>Don't miss this opportunity!<br>Sew <u>stretch fabric</u> like a pro — on your regular machine.</h2>
+    <p class="lead">Get it today at <b>70% OFF</b> — a <b>one-time payment</b> of $37 with <b>instant access</b> and every future update included.</p>
+    <img class="mockimg" src="img/mockup-oferta.webp" alt="Stretch Fabric Made Easy guide + 4 bonuses">
+    <div class="limited">LIMITED-TIME DISCOUNT</div>
+    <div class="normal">Regular price: <s>$127.00 USD</s></div>
+    <div class="launch">OFFER ONLY TODAY, <b class="today"></b></div>
+    <div class="price"><span class="cur">$</span><span class="int">37</span><span class="cents">.00</span></div>
+    <a class="btn" href="https://pay.hotmart.com/F108881600X?off=60ykv6bl">🛒 Yes, I want the guide!</a>
+    <div class="secure">🔒 Secure checkout · Instant access by email</div>
+    <div class="guarantee">
+      <div class="seal">7<small>DAYS</small></div>
+      <p><b>7-day money-back guarantee.</b> Try the guide. If your seams don't improve, just send us an email and we'll refund every cent. No questions asked.</p>
+    </div>
+  </section>
+</div>
+
+<!-- ================= REVIEWS ================= -->
+<!-- IMPORTANTE: use só depoimentos REAIS de clientes (com autorização). Troque os textos e fotos abaixo. -->
+<section class="reviews">
+  <div class="review">
+    <div class="stars">★★★★★</div>
+    <h4>Review 100% recommended</h4>
+    <p>I love this guide! I liked it so much that I printed the whole thing out to keep on hand at the office. It’s simple, instructive, and I use it all the time. I highly recommend it!</p>
+    <img class="review-img" src="img/reviews/review-1.webp" alt="Customer with the Stretch Fabric Made Easy guide">
+    <div class="who"><span class="av">👤</span>Amy L.</div>
+  </div>
+
+  <div class="review">
+    <div class="stars">★★★★★</div>
+    <h4>Excellent!</h4>
+    <p>I was worried I wouldn't be able to manage since everything is digital, but it’s not complicated at all. My grandson showed me how once, and now I can open the guides all by myself whenever I’m about to sew. Thank you.</p>
+    <img class="review-img" src="img/reviews/review-2.webp" alt="Customer with the Stretch Fabric Made Easy guide">
+    <div class="who"><span class="av">👤</span>Emily V.</div>
+  </div>
+
+  <div class="review">
+    <div class="stars">★★★★★</div>
+    <h4>It’s well worth it!</h4>
+    <p>You really had to share this with us!!!! I printed out all the guides, and now I always keep the little booklet with me whenever I sew. The guides are wonderful!</p>
+    <img class="review-img" src="img/reviews/review-3.webp" alt="Customer with the Stretch Fabric Made Easy guide">
+    <div class="who"><span class="av">👤</span>Karen T.</div>
+  </div>
+
+  <div class="review">
+    <div class="stars">★★★★★</div>
+    <h4>It’s worth exploring!</h4>
+    <p>It turned out to be quite simple, after all... now I can open things up to sew my own clothes, and I just pick what I need as I go along.</p>
+    <img class="review-img" src="img/reviews/review-4.webp" alt="Customer with the Stretch Fabric Made Easy guide">
+    <div class="who"><span class="av">👤</span>Lauren C.</div>
+  </div>
+
+  <div class="review">
+    <div class="stars">★★★★★</div>
+    <h4>Very cheap for what you get!</h4>
+    <p>I didn’t have any trouble at all! The material is very easy to follow. I recommend it.</p>
+    <img class="review-img" src="img/reviews/review-5.webp" alt="Customer with the Stretch Fabric Made Easy guide">
+    <div class="who"><span class="av">👤</span>Alice C.</div>
+  </div>
+
+  <div class="review">
+    <div class="stars">★★★★★</div>
+    <h4>I loved</h4>
+    <p>I printed everything out and had it bound. Now I use the book practically every day.</p>
+    <img class="review-img" src="img/reviews/review-6.webp" alt="Customer with the Stretch Fabric Made Easy guide">
+    <div class="who"><span class="av">👤</span>Margaret S.</div>
+  </div>
+</section>
+
+<!-- ================= BONUSES ================= -->
+<h2 class="bonus-title">Order <b>today</b> and you'll also get <b>4 Exclusive Bonuses:</b></h2>
+<section class="bonuses">
+  <div class="bonus-grid">
+    <div class="bonus">
+      <img class="bonus-img" src="img/bonus-1.webp" alt="Bonus 1 cover">
+      <span class="lbl">BONUS 1</span>
+      <h4>Needle &amp; Thread Cheat Sheet</h4>
+      <p>A printable cheat sheet: the right needle, thread and stitch for every fabric. Tape it next to your machine.</p>
+      <span class="val">Value: $9</span>
+    </div>
+    <div class="bonus">
+      <img class="bonus-img" src="img/bonus-2.webp" alt="Bonus 2 cover">
+      <span class="lbl">BONUS 2</span>
+      <h4>Perfect Fit for Any Body</h4>
+      <p>How to adjust any knit pattern for your shape — full bust, curvy hips, long legs, plus size.</p>
+      <span class="val">Value: $12</span>
+    </div>
+    <div class="bonus">
+      <img class="bonus-img" src="img/bonus-3.webp" alt="Bonus 3 cover">
+      <span class="lbl">BONUS 3</span>
+      <h4>The Wavy Seam Fix-It Guide</h4>
+      <p>Already have a project with wavy hems or skipped stitches? Here's how to rescue it.</p>
+      <span class="val">Value: $9</span>
+    </div>
+    <div class="bonus">
+      <img class="bonus-img" src="img/bonus-4.webp" alt="Bonus 4 cover">
+      <span class="lbl">BONUS 4</span>
+      <h4>Elastic Waistbands Made Simple</h4>
+      <p>Comfy waistbands that don't roll, twist or dig in — for leggings, joggers and skirts.</p>
+      <span class="val">Value: $9</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EMOTIONAL BANNER ================= -->
+<section class="banner">
+  <img class="banner-img" src="img/banner.webp" alt="Woman wearing a knit outfit she sewed herself">
+  <div class="panel">
+    <span class="chip">Download today<br>and start sewing</span>
+    <h3>Smooth seams, clothes that fit, zero frustration — it's possible!</h3>
+    <div class="script">Imagine wearing something you made yourself...</div>
+  </div>
+</section>
+
+<!-- ================= OFFER #2 ================= -->
+<div class="wrap">
+  <section class="offer">
+    <h2>Don't miss this opportunity!<br>Sew <u>stretch fabric</u> like a pro — on your regular machine.</h2>
+    <p class="lead">Get it today at <b>70% OFF</b> — a <b>one-time payment</b> of $37 with <b>instant access</b> and every future update included.</p>
+    <img class="mockimg" src="img/mockup-oferta.webp" alt="Stretch Fabric Made Easy guide + 4 bonuses">
+    <div class="limited">LIMITED-TIME DISCOUNT</div>
+    <div class="normal">Regular price: <s>$127.00 USD</s></div>
+    <div class="launch">OFFER ONLY TODAY, <b class="today"></b></div>
+    <div class="price"><span class="cur">$</span><span class="int">37</span><span class="cents">.00</span></div>
+    <a class="btn" href="https://pay.hotmart.com/F108881600X?off=60ykv6bl">🛒 Yes, I want the guide!</a>
+    <div class="secure">🔒 Secure checkout · Instant access by email</div>
+  </section>
+</div>
+
+<!-- ================= RECAP ================= -->
+<section class="recap">
+  <h2>Here's everything you get...</h2>
+  <div class="item">🧵 <b>The complete Stretch Fabric Made Easy guide</b> — machine setup, the 9 fatal mistakes and the knit fabric encyclopedia.</div>
+  <div class="item">👕 <b>10 beginner projects</b> with patterns you draft from your own measurements (XS to 4XL).</div>
+  <div class="item">📝 Step-by-step instructions with <b>clear photos of every stage.</b></div>
+  <div class="item">🎁 <b>4 exclusive bonuses</b> (a $39 value) — included free today.</div>
+  <div class="item">📧 <b>Instant access</b> sent to your email right after purchase.</div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq">
+  <h2>Questions? We've got answers.</h2>
+  <details open>
+    <summary>Do I need a serger or overlock machine?</summary>
+    <div class="ans">No. Everything in the guide was designed for a regular home sewing machine with a zigzag or stretch stitch — which almost every machine has.</div>
+  </details>
+  <details>
+    <summary>I'm a complete beginner. Is this for me?</summary>
+    <div class="ans">Yes. We start from the basics (which needle, which thread, which stitch) and the first projects are simple enough to finish in an afternoon.</div>
+  </details>
+  <details>
+    <summary>Will it work with my sewing machine brand?</summary>
+    <div class="ans">Yes. The settings work for Brother, Singer, Janome, Juki, Bernina and any other home machine. We show you how to find the right settings on yours.</div>
+  </details>
+  <details>
+    <summary>Is this a physical book or digital?</summary>
+    <div class="ans">It's 100% digital. You get instant access by email and can read it on your phone, tablet or computer — or print the parts you want to keep next to your machine.</div>
+  </details>
+  <details>
+    <summary>Why buy this instead of watching free videos?</summary>
+    <div class="ans">Free videos are scattered, often contradict each other and skip the details. Here everything is organized step by step in one place, with charts and patterns you can use right away.</div>
+  </details>
+  <details>
+    <summary>What if I don't like it?</summary>
+    <div class="ans">You're covered by our 7-day money-back guarantee. Just send us an email and we'll refund 100% of your payment.</div>
+  </details>
+</section>
+
+<footer>
+  <p>© 2026 Stretch Fabric Made Easy. All rights reserved.</p>
+  <p>Results depend on each person's practice, equipment and materials.</p>
+  <p>Helen Brooks is a digital character created to represent the brand and present the content of this guide.</p>
+  <p><a href="#">Privacy Policy</a> · <a href="#">Terms of Use</a> · <a href="#">Contact</a></p>
+</footer>
+
+<script>
+  // Data de hoje no formato americano (MM/DD/YYYY), atualiza sozinha todo dia
+  (function(){
+    var d=new Date(), p=function(n){return (n<10?'0':'')+n};
+    var txt=p(d.getMonth()+1)+'/'+p(d.getDate())+'/'+d.getFullYear();
+    document.querySelectorAll('.today').forEach(function(el){el.textContent=txt});
+  })();
+  // Contador de pessoas vendo a oferta (oscila entre 38 e 61)
+  (function(){
+    var el=document.querySelector('.viewers'); if(!el) return;
+    var n=40+Math.floor(Math.random()*15);
+    el.textContent=n;
+    setInterval(function(){
+      n+=Math.floor(Math.random()*5)-2;
+      n=Math.max(38,Math.min(61,n));
+      el.textContent=n;
+    },4000);
+  })();
+</script>
+
+</body>
+</html>
